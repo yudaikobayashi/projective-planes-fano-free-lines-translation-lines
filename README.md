@@ -12,7 +12,9 @@ Call a line ℓ of a projective plane **Fano-free** if no Fano subplane contains
 
 Statement 1 for all finite planes of odd order is equivalent to an open problem in Banakh's book [B, Problem 49.17.19]: *is a finite affine plane with no parallelogram whose diagonals are parallel a translation plane?* A positive answer would imply Neumann's conjecture [B, Remark 49.17.22]. We do not know an earlier systematic check of this problem, or an earlier statement of 2.
 
-**What is not claimed.** Nothing here is a theorem about all planes, except the lemma in §2. That every one of these planes contains a Fano subplane is not new: the numbers of Fano subplanes are in Moorhouse's tables, and our counts agree with them for all 204 non-Desarguesian planes of orders 25 and 27. The planes in the lists are mostly translation planes and planes derived from them, with many collineations, so the evidence is biased. No non-Desarguesian plane of prime order is known, so the data say nothing direct about prime orders.
+**What is not claimed.** Nothing in this README is a theorem about all planes, except the lemma in §2. That every one of these planes contains a Fano subplane is not new: the numbers of Fano subplanes are in Moorhouse's tables, and our counts agree with them for all 204 non-Desarguesian planes of orders 25 and 27. The planes in the lists are mostly translation planes and planes derived from them, with many collineations, so the evidence is biased. No non-Desarguesian plane of prime order is known, so the data say nothing direct about prime orders.
+
+**Small theorems.** [`theorems.md`](theorems.md) proves, for a Bol-type configurational condition UT(V; Z) on one pair of points V, Z of a line ℓ: for prime order and for order p² (p odd) it implies (V, ℓ)-transitivity, and for every odd order it implies that no Fano subplane contains V and Z. These follow in a few lines from known theorems on Bol loops (Robinson, Burn); the file gives self-contained proofs and states the relation to the literature.
 
 Not peer reviewed. Programs and derivations were made by AI (Claude, Anthropic) under the author's direction.
 
@@ -97,6 +99,7 @@ Implementation 2 counts intercalates as 2-cycles of the permutations between pai
 The plane data are not included; they are at [M25] and [M27]. **Naming:** the two implementations read the incidence files in opposite orientations, so a plane called `x` in the results of one is `xDual` (order 25) or `dx` (order 27) in the results of the other. Statements in this README do not depend on the orientation, except the remark on translation lines in §3.1.
 
 - `code/implementation-1/`, `results/implementation-1/` — per-plane results (`res*.txt`: Fano count, 3-nets without intercalates, groups; `pair*.txt`: Fano-free lines, points and pairs; `inv*.txt`: inverse property; `why.txt`: elation and homology groups for the Fano-free pairs that are not explained by a transitivity).
+- `code/theorems-check/` — two independent numerical checks of the statements in `theorems.md`.
 - `code/implementation-2/`, `results/implementation-2/` — one line per plane: `fano` (Fano subplanes), `N2` (3-nets without intercalates), `grp`, `nongrp_rel`, `nongrp_norel` (groups, non-groups with and without an F_p-relation), `free_lines` (Fano-free lines, with the order of the elation group of each), `pairs` (Fano-free pairs), `exc` (exceptions to result 2), `minmax` (smallest value of the largest of the three group orders).
 
 Running time is about 20 minutes on one thread for implementation 2.
