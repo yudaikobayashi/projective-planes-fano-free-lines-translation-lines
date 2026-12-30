@@ -1,0 +1,16 @@
+andreDual N2 17316 group 13104 nongroup 4212 rho2_all_isotopes_all_conj 0 rho2_all_isotopes_some_conj 0 rho2_no_isotope 0 zerolines 0 group_control_bad 0 | good base cells of 729 (3 conjugates sorted): (27,27,27):4212
+andre N2 3276 group 3276 nongroup 0 rho2_all_isotopes_all_conj 0 rho2_all_isotopes_some_conj 0 rho2_no_isotope 0 zerolines 1 group_control_bad 0 | good base cells of 729 (3 conjugates sorted):
+desargDual N2 2479932 group 2479932 nongroup 0 rho2_all_isotopes_all_conj 0 rho2_all_isotopes_some_conj 0 rho2_no_isotope 0 zerolines 757 group_control_bad 0 | good base cells of 729 (3 conjugates sorted):
+desarg N2 2479932 group 2479932 nongroup 0 rho2_all_isotopes_all_conj 0 rho2_all_isotopes_some_conj 0 rho2_no_isotope 0 zerolines 757 group_control_bad 0 | good base cells of 729 (3 conjugates sorted):
+figDual N2 988 group 52 nongroup 936 rho2_all_isotopes_all_conj 0 rho2_all_isotopes_some_conj 0 rho2_no_isotope 0 zerolines 0 group_control_bad 0 | good base cells of 729 (3 conjugates sorted): (153,153,153):936
+fig N2 988 group 52 nongroup 936 rho2_all_isotopes_all_conj 0 rho2_all_isotopes_some_conj 0 rho2_no_isotope 0 zerolines 0 group_control_bad 0 | good base cells of 729 (3 conjugates sorted): (153,153,153):936
+flag4Dual N2 13104 group 13104 nongroup 0 rho2_all_isotopes_all_conj 0 rho2_all_isotopes_some_conj 0 rho2_no_isotope 0 zerolines 0 group_control_bad 0 | good base cells of 729 (3 conjugates sorted):
+flag4 N2 3276 group 3276 nongroup 0 rho2_all_isotopes_all_conj 0 rho2_all_isotopes_some_conj 0 rho2_no_isotope 0 zerolines 1 group_control_bad 0 | good base cells of 729 (3 conjugates sorted):
+flag6Dual N2 13104 group 13104 nongroup 0 rho2_all_isotopes_all_conj 0 rho2_all_isotopes_some_conj 0 rho2_no_isotope 0 zerolines 0 group_control_bad 0 | good base cells of 729 (3 conjugates sorted):
+flag6 N2 3276 group 3276 nongroup 0 rho2_all_isotopes_all_conj 0 rho2_all_isotopes_some_conj 0 rho2_no_isotope 0 zerolines 1 group_control_bad 0 | good base cells of 729 (3 conjugates sorted):
+heringDual N2 32760 group 13104 nongroup 19656 rho2_all_isotopes_all_conj 0 rho2_all_isotopes_some_conj 0 rho2_no_isotope 19656 zerolines 0 group_control_bad 0 | good base cells of 729 (3 conjugates sorted): (0,0,0):19656
+hering N2 3276 group 3276 nongroup 0 rho2_all_isotopes_all_conj 0 rho2_all_isotopes_some_conj 0 rho2_no_isotope 0 zerolines 1 group_control_bad 0 | good base cells of 729 (3 conjugates sorted):
+sherkDual N2 15210 group 13104 nongroup 2106 rho2_all_isotopes_all_conj 0 rho2_all_isotopes_some_conj 0 rho2_no_isotope 2106 zerolines 0 group_control_bad 0 | good base cells of 729 (3 conjugates sorted): (0,0,0):2106
+sherk N2 3276 group 3276 nongroup 0 rho2_all_isotopes_all_conj 0 rho2_all_isotopes_some_conj 0 rho2_no_isotope 0 zerolines 1 group_control_bad 0 | good base cells of 729 (3 conjugates sorted):
+twistedDual N2 34866 group 15912 nongroup 18954 rho2_all_isotopes_all_conj 0 rho2_all_isotopes_some_conj 0 rho2_no_isotope 18954 zerolines 1 group_control_bad 0 | good base cells of 729 (3 conjugates sorted): (0,0,0):18954
+twisted N2 34866 group 15912 nongroup 18954 rho2_all_isotopes_all_conj 0 rho2_all_isotopes_some_conj 0 rho2_no_isotope 18954 zerolines 1 group_control_bad 0 | good base cells of 729 (3 conjugates sorted): (0,0,0):18954

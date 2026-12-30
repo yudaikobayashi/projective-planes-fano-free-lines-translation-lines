@@ -1,0 +1,4 @@
+desarg	fano=0	N2=10920	grp=10920	grp_norel=0	nongrp_rel=0	nongrp_norel=0	free_lines=91	[0:81,1:81,2:81,3:81,4:81]	linesN2=91	pairs=4095	exc=0	by_axis=4095	by_center=4095	minmax=81	plainchk=0	sec=0.1
+dhall	fano=51840	N2=480	grp=480	grp_norel=0	nongrp_rel=0	nongrp_norel=0	free_lines=0	[]	linesN2=10	pairs=90	exc=0	by_axis=90	by_center=90	minmax=81	plainchk=0	sec=0.0
+hall	fano=51840	N2=1200	grp=1200	grp_norel=0	nongrp_rel=0	nongrp_norel=0	free_lines=1	[90:81]	linesN2=91	pairs=45	exc=0	by_axis=45	by_center=45	minmax=81	plainchk=0	sec=0.0
+hughes	fano=33696	N2=1794	grp=78	grp_norel=0	nongrp_rel=1716	nongrp_norel=0	free_lines=0	[]	linesN2=91	pairs=0	exc=0	by_axis=0	by_center=0	minmax=0	plainchk=0	sec=0.0

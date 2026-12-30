@@ -1,0 +1,16 @@
+andreDual orbits 3 zerolines 0 zeropoints 1 zeropairs 756 explained 756 UNEXPLAINED 0 zeroflags 28 transitive_flags 28 maxZeroZ 20 of 26
+andre orbits 3 zerolines 1 zeropoints 0 zeropairs 378 explained 378 UNEXPLAINED 0 zeroflags 28 transitive_flags 28 maxZeroZ 0 of 26
+desargDual orbits 1 zerolines 757 zeropoints 757 zeropairs 286146 explained 286146 UNEXPLAINED 0 zeroflags 21196 transitive_flags 21196 maxZeroZ 0 of 26
+desarg orbits 1 zerolines 757 zeropoints 757 zeropairs 286146 explained 286146 UNEXPLAINED 0 zeroflags 21196 transitive_flags 21196 maxZeroZ 0 of 26
+figDual orbits 3 zerolines 0 zeropoints 0 zeropairs 0 explained 0 UNEXPLAINED 0 zeroflags 0 transitive_flags 0 maxZeroZ 2 of 26
+fig orbits 3 zerolines 0 zeropoints 0 zeropairs 0 explained 0 UNEXPLAINED 0 zeroflags 0 transitive_flags 0 maxZeroZ 2 of 26
+flag4Dual orbits 2 zerolines 0 zeropoints 1 zeropairs 756 explained 756 UNEXPLAINED 0 zeroflags 28 transitive_flags 28 maxZeroZ 2 of 26
+flag4 orbits 2 zerolines 1 zeropoints 0 zeropairs 378 explained 378 UNEXPLAINED 0 zeroflags 28 transitive_flags 28 maxZeroZ 0 of 26
+flag6Dual orbits 2 zerolines 0 zeropoints 1 zeropairs 756 explained 756 UNEXPLAINED 0 zeroflags 28 transitive_flags 28 maxZeroZ 2 of 26
+flag6 orbits 2 zerolines 1 zeropoints 0 zeropairs 378 explained 378 UNEXPLAINED 0 zeroflags 28 transitive_flags 28 maxZeroZ 0 of 26
+heringDual orbits 2 zerolines 0 zeropoints 1 zeropairs 756 explained 756 UNEXPLAINED 0 zeroflags 28 transitive_flags 28 maxZeroZ 8 of 26
+hering orbits 2 zerolines 1 zeropoints 0 zeropairs 378 explained 378 UNEXPLAINED 0 zeroflags 28 transitive_flags 28 maxZeroZ 0 of 26
+sherkDual orbits 3 zerolines 0 zeropoints 1 zeropairs 783 explained 756 UNEXPLAINED 27 zeroflags 28 transitive_flags 28 maxZeroZ 26 of 26
+sherk orbits 3 zerolines 1 zeropoints 0 zeropairs 378 explained 378 UNEXPLAINED 0 zeroflags 28 transitive_flags 28 maxZeroZ 0 of 26
+twistedDual orbits 3 zerolines 1 zeropoints 1 zeropairs 1107 explained 1107 UNEXPLAINED 0 zeroflags 55 transitive_flags 55 maxZeroZ 8 of 26
+twisted orbits 3 zerolines 1 zeropoints 1 zeropairs 1107 explained 1107 UNEXPLAINED 0 zeroflags 55 transitive_flags 55 maxZeroZ 8 of 26

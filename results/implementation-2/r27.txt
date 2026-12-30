@@ -1,0 +1,13 @@
+andre	fano=51744420	N2=17316	grp=13104	grp_norel=0	nongrp_rel=0	nongrp_norel=4212	free_lines=0	[]	linesN2=28	pairs=756	exc=0	by_axis=756	by_center=756	minmax=729	plainchk=189	sec=11.2
+dandre	fano=51744420	N2=3276	grp=3276	grp_norel=0	nongrp_rel=0	nongrp_norel=0	free_lines=1	[0:729]	linesN2=1	pairs=378	exc=0	by_axis=378	by_center=378	minmax=729	plainchk=189	sec=5.2
+desarg	fano=0	N2=2479932	grp=2479932	grp_norel=0	nongrp_rel=0	nongrp_norel=0	free_lines=757	[0:729,1:729,2:729,3:729,4:729]	linesN2=757	pairs=286146	exc=0	by_axis=286146	by_center=286146	minmax=729	plainchk=189	sec=78.3
+dflag4	fano=68689296	N2=3276	grp=3276	grp_norel=0	nongrp_rel=0	nongrp_norel=0	free_lines=1	[0:729]	linesN2=1	pairs=378	exc=0	by_axis=378	by_center=378	minmax=729	plainchk=189	sec=4.4
+dflag6	fano=69587424	N2=3276	grp=3276	grp_norel=0	nongrp_rel=0	nongrp_norel=0	free_lines=1	[0:729]	linesN2=1	pairs=378	exc=0	by_axis=378	by_center=378	minmax=729	plainchk=189	sec=4.4
+dhering	fano=59363928	N2=3276	grp=3276	grp_norel=0	nongrp_rel=0	nongrp_norel=0	free_lines=1	[0:729]	linesN2=1	pairs=378	exc=0	by_axis=378	by_center=378	minmax=729	plainchk=189	sec=4.4
+dsherk	fano=66174246	N2=3276	grp=3276	grp_norel=0	nongrp_rel=0	nongrp_norel=0	free_lines=1	[0:729]	linesN2=1	pairs=378	exc=0	by_axis=378	by_center=378	minmax=729	plainchk=189	sec=4.4
+fig	fano=58608576	N2=988	grp=52	grp_norel=0	nongrp_rel=0	nongrp_norel=936	free_lines=0	[]	linesN2=13	pairs=0	exc=0	by_axis=0	by_center=0	minmax=0	plainchk=189	sec=4.2
+flag4	fano=68689296	N2=13104	grp=13104	grp_norel=0	nongrp_rel=0	nongrp_norel=0	free_lines=0	[]	linesN2=28	pairs=756	exc=0	by_axis=756	by_center=756	minmax=729	plainchk=189	sec=7.8
+flag6	fano=69587424	N2=13104	grp=13104	grp_norel=0	nongrp_rel=0	nongrp_norel=0	free_lines=0	[]	linesN2=28	pairs=756	exc=0	by_axis=756	by_center=756	minmax=729	plainchk=189	sec=7.8
+hering	fano=59363928	N2=32760	grp=13104	grp_norel=0	nongrp_rel=19656	nongrp_norel=0	free_lines=0	[]	linesN2=28	pairs=756	exc=0	by_axis=756	by_center=756	minmax=729	plainchk=189	sec=12.2
+sherk	fano=66174246	N2=15210	grp=13104	grp_norel=0	nongrp_rel=0	nongrp_norel=2106	free_lines=0	[]	linesN2=28	pairs=783	exc=0	by_axis=783	by_center=756	minmax=81	plainchk=189	sec=7.9
+twisted	fano=65505024	N2=34866	grp=15912	grp_norel=0	nongrp_rel=18954	nongrp_norel=0	free_lines=1	[0:729]	linesN2=28	pairs=1107	exc=0	by_axis=1107	by_center=1107	minmax=729	plainchk=189	sec=12.0
